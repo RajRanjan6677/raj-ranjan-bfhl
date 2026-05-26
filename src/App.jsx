@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './App.css';
 
-const API_ROOT = 'http://localhost:5000/bfhl/tasks'; // Replace with live Render deployment target configuration
+const API_ROOT = 'https://raj-ranjan-bfhl-backend.onrender.com/bfhl/tasks'; // Replace with live Render deployment target configuration
 
 function App() {
   const [tasks, setTasks] = useState([]);
